@@ -1,0 +1,13 @@
+Project:
+  environments:
+    web:
+      host: https://google.com/?hl=en
+      headless: false
+      language: ENG
+
+  general:
+    log:
+      level: INFO
+      colorize: true
+      remove_stderr: true
+    reports_path:

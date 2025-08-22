@@ -18,3 +18,9 @@ Run pre-commit for all files
 ```
 pre-commit run --all-files
 ```
+
+Install browsers
+```
+playwright install chromium
+sudo playwright install-deps
+```
